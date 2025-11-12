@@ -42,7 +42,7 @@ def skip_retrain_task():
 
 
 with DAG(
-    dag_id="model_drift_detection_and_retraining",
+    dag_id="data_model_drift_detection_and_retraining",
     schedule=None,  # Manual trigger
     start_date=datetime(2024, 1, 1),
     catchup=False,
